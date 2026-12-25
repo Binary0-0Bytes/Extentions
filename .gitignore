@@ -1,0 +1,10 @@
+# Folders
+venv/
+__pycache__/
+migrations/
+
+# File Extentions
+*pyc
+
+# Files
+db.sqlite3
